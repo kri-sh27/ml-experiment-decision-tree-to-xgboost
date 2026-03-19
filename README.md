@@ -137,7 +137,7 @@ The dataset is split into:
 ## 📁 Project Structure
 
 ```
-ml-model-comparison-breast-cancer/
+ml-experiment-decision-tree-to-xgboost/
 │
 ├── data/
 ├── notebooks/
